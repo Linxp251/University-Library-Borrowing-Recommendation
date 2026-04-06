@@ -1,0 +1,7 @@
+timestamp,mode,success,total_time,preprocess_time,train_time,predict_time,evaluate_time,metrics
+2025-11-17 16:19:07,advanced-only,1,5.43,0.00,0.00,0.00,0.00,
+2025-11-17 16:21:02,advanced-only,0,0.78,0.00,0.00,0.00,0.00,
+2025-11-17 16:25:35,advanced-only,1,5.51,0.00,0.00,0.00,0.00,
+2025-11-18 00:20:29,advanced-only,0,1.07,0.00,0.00,0.00,0.00,
+2025-11-18 00:20:54,advanced-only,1,8.96,0.00,0.00,0.00,0.00,
+2025-11-20 03:05:14,advanced-only,1,17.48,0.00,0.00,0.00,0.00,

@@ -1,0 +1,2 @@
+hit_rate,accuracy,precision,recall,f1,sklearn_f1,hit_count,total_users
+0.065,0.065,0.026878015161957272,0.065,0.03803022915650903,0.12206572769953052,39,600

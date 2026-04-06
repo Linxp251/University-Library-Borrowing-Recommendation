@@ -1,0 +1,12 @@
+node_modules
+.git
+__pycache__
+*.pyc
+venv
+.env.local
+*.log
+logs/
+deploy/library_recommend_dump.sql
+*.tar.gz
+*.zip
+*.vsix
